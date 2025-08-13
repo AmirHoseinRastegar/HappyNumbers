@@ -12,4 +12,4 @@ def happyNumber(n: int) :
         steps.append(n)
         print(n)
     steps.append(n)
-    return (steps, n==1)
+    return (steps, n==1) 
